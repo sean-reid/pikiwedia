@@ -15,7 +15,7 @@
     "test:e2e": "playwright test"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260801.1",
+    "@cloudflare/workers-types": "^5.20260811.1",
     "@playwright/test": "^1.54.0",
     "@types/node": "^26.1.2",
     "eslint": "^10.8.0",
